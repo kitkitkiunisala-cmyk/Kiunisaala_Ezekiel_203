@@ -1,0 +1,68 @@
+#main_content{ 
+display:grid;
+grid-template-areas:
+'header header header header'
+'navigation content content content'
+'navigation content content content'
+'footer footer footer footer'
+;
+}
+#header{
+    font-style: normal;
+    color: red;
+    background-color: beige;
+    height: 60px;
+    text-align: center;
+    grid-area:header;
+
+}
+#navigation{
+    font-style: normal;
+    color: red;
+    background-color: bisque;
+    width: 100px;
+    text-align: center;
+    grid-area:navigation;
+}
+#content{
+    font-style: normal;
+    color: red;
+    object-position: center;
+    font-size: large;
+    font-style: oblique;
+    text-align: center;
+    grid-area:content;
+    height: 800px;
+}
+#footer{
+    background-color: beige;
+    height: 60px;
+    text-align: left;
+    grid-area:footer; 
+    display: inline-flex;
+    justify-content: space-between;
+}
+#Login_page{
+display:grid;
+grid-template-areas:
+'Lhead Lhead Lhead Lhead'
+'Lnav Lcont Lcont Lcont'
+'Lnav Lcont Lcont Lcont'
+'Lfoot Lfoot Lfoot Lfoot'
+;
+}
+#Lhead{
+    background-color:red ;
+}
+#Lnav{
+    background-color: bisque;
+}
+#Lcont{
+    background-color: khaki;
+}
+#Lfoot{
+    background-color: fuchsia;
+}
+#submit{ color: aqua;
+
+}
